@@ -29,7 +29,9 @@ public class TestClass
             System.out.print("Binary conversion : ");
             converter.getBinaryNumber();
             System.out.println("\n");
-        }
+            
+        }    
+        
     }
     
 }
